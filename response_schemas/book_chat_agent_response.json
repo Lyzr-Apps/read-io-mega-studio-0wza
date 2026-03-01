@@ -1,0 +1,24 @@
+{
+  "agent_name": "Book Chat Agent",
+  "agent_id": "69a3dd6697f8b8819ee0a9da",
+  "description": "Answers user questions about the current chapter using RAG retrieval from vectorized book content. Supports ELI5 simplification, tutor-style follow-ups, and strict fact-based answers sourced only from the book. Also generates short, detailed, and bullet-point chapter summaries on demand.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "answer": "string",
+    "source_passages": [
+      "string"
+    ],
+    "response_type": "string",
+    "confidence": "string"
+  },
+  "example_response": {
+    "answer": "The main answer or summary text",
+    "source_passages": [
+      "sample string"
+    ],
+    "response_type": "Type of response: qa, summary_short, summary_detailed, summary_bullet",
+    "confidence": "How confident the agent is: high, medium, low"
+  }
+}

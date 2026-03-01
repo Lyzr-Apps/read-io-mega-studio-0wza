@@ -1,0 +1,15 @@
+{
+  "agent_name": "Book Chat Agent",
+  "agent_id": "69a3dd6697f8b8819ee0a9da",
+  "agent_type": "json",
+  "accessor": "result.response",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "rag_id": "69a3dd52f572c99c0ffbf8bb",
+  "schema": {
+    "answer": "string - The main answer or summary text",
+    "source_passages": "string[] - Relevant passages from the book",
+    "response_type": "string - Type: qa, summary_short, summary_detailed, summary_bullet",
+    "confidence": "string - Confidence level: high, medium, low"
+  }
+}

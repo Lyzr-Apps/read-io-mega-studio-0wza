@@ -1,0 +1,41 @@
+{
+  "workflow": {
+    "nodes": [
+      {
+        "id": "input_node",
+        "type": "Input",
+        "label": "User Query / Summary Request",
+        "nodeCategory": "input"
+      },
+      {
+        "id": "book_chat_agent",
+        "type": "Agent",
+        "label": "Book Chat Agent",
+        "nodeCategory": "agent",
+        "agent_id": "69a3dd6697f8b8819ee0a9da",
+        "agent_name": "Book Chat Agent",
+        "model": "gemini-2.5-pro",
+        "provider": "Google",
+        "has_knowledge_base": true,
+        "rag_id": "69a3dd52f572c99c0ffbf8bb",
+        "rag_name": "readiobookknowledgebase0m1y"
+      },
+      {
+        "id": "output_node",
+        "type": "Output",
+        "label": "Response",
+        "nodeCategory": "end"
+      }
+    ],
+    "edges": [
+      {
+        "source": "input_node",
+        "target": "book_chat_agent"
+      },
+      {
+        "source": "book_chat_agent",
+        "target": "output_node"
+      }
+    ]
+  }
+}
